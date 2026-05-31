@@ -1,3 +1,5 @@
+vim.opt.termguicolors = false
+vim.cmd('colorscheme default')
 
 vim.g.mapleader = " "
 vim.keymap.set("n", "-", ":Ex<CR>")
